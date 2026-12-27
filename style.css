@@ -535,12 +535,15 @@ header {
 
 /* ===== FOOTER ===== */
 footer {
-  grid-column: 1 / -1;
   width: 100%;
+  max-width: none;
+  margin: 0;
+  align-self: stretch;
+  flex-shrink: 0;
   background-color: var(--paper);
   color: var(--ink);
   text-align: center;
-  padding: 14px 16px;
+  padding: 14px 24px;
   border-top: 2px solid var(--slate-line);
   font-size: 12.5px;
 }
