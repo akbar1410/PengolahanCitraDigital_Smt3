@@ -425,15 +425,16 @@ header {
 
 .profile-photo-bp {
   width: 190px;
-  height: 190px;
+  height: 210px;
   object-fit: cover;
-  object-position: center top;
+  object-position: center 78%;
   border-radius: 10px;
   border: 2.5px solid #0f766e;
   background-color: var(--slate-soft);
   margin: 6px 0 14px;
   transition: transform 0.22s ease, box-shadow 0.22s ease;
 }
+
 
 .profile-card-bp:hover .profile-photo-bp {
   transform: translateY(-4px);
